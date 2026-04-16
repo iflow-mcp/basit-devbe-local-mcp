@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import app from "./app.js";
 import { config } from "./config.js";
 import { logStartupBanner, flushAndExit } from "./logger.js";
